@@ -2,9 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test(
   "Cvičení: Kontrola Okna přidávání nového projektu",
-  {
-    tag: "@githubactions",
-  },
+  { tag: "@githubactions" },
   async ({ page }) => {
     await page.goto("https://tredgate.com/pmtool/");
     await page.locator("#username").fill("playwright_jaro24");
