@@ -1,0 +1,25 @@
+{
+  "name": "playwright_course_david",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmarcanik/playwright_course_david.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dmarcanik/playwright_course_david/issues"
+  },
+  "homepage": "https://github.com/dmarcanik/playwright_course_david#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.9.0"
+  }
+}
